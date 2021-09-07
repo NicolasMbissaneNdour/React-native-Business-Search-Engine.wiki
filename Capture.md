@@ -1,1 +1,0 @@
-![](https://github.com/NicolasMbissaneNdour/React-native-Business-Search-Engine/blob/main/screens/Screenshot_20210907-174109.png?raw=true)
